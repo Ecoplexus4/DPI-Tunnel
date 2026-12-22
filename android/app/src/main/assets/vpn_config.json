@@ -1,0 +1,24 @@
+{
+  "activeProfileId": "tls-split",
+  "hostsFilterEnabled": true,
+  "matchSubdomains": true,
+  "blockAction": "NXDOMAIN",
+  "whitelist": [
+    { "pattern": "*.local", "scope": "FULL_BYPASS" },
+    { "pattern": "localhost", "scope": "FULL_BYPASS" },
+    { "pattern": "*.gov", "scope": "FULL_BYPASS" }
+  ],
+  "splitTunnelEnabled": true,
+  "splitTunnelMode": "BYPASS_SELECTED",
+  "dnsProtocol": "DOH",
+  "udpPrimary": "1.1.1.1",
+  "udpPort": 53,
+  "dohUrl": "https://cloudflare-dns.com/dns-query",
+  "dotHost": "one.one.one.one",
+  "dotPort": 853,
+  "bootstrapIp": "1.1.1.1",
+  "ipv6Enabled": true,
+  "quicPolicy": "ICMP_UNREACHABLE",
+  "blockUdp853": true,
+  "autoStartOnBoot": true
+}

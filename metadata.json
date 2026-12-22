@@ -1,0 +1,6 @@
+{
+  "name": "PacketBridge",
+  "description": "Android VpnService local networking utility for packet fragmentation, TCP/TLS routing profiles, hosts-based content filtering, domain exclusions, app split tunneling, custom DNS (UDP/DoH/DoT), and QUIC/UDP 443 control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

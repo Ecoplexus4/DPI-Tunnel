@@ -1,0 +1,8 @@
+<resources>
+    <color name="brand_teal">#0F766E</color>
+    <color name="brand_teal_dark">#115E59</color>
+    <color name="brand_surface">#F4F6F9</color>
+    <color name="brand_card">#FFFFFF</color>
+    <color name="brand_ink">#0F172A</color>
+    <color name="ic_launcher_bg">#0F172A</color>
+</resources>

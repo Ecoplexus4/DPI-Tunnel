@@ -1,0 +1,14 @@
+# PacketBridge default hosts blocklist
+0.0.0.0 doubleclick.net
+0.0.0.0 adservice.google.com
+0.0.0.0 googlesyndication.com
+0.0.0.0 google-analytics.com
+0.0.0.0 app-measurement.com
+0.0.0.0 mixpanel.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 ads.tracker.net
+0.0.0.0 telemetry.microsoft.com
+0.0.0.0 metrics.icloud.com
+0.0.0.0 analytics.tiktok.com
