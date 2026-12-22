@@ -2,6 +2,7 @@ package dev.packetbridge.vpn.vpn
 
 import android.net.VpnService
 import dev.packetbridge.vpn.model.DnsProtocol
+import okhttp3.Dns
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -42,7 +43,11 @@ class DnsForwarder(
 
     private val httpClient: OkHttpClient = OkHttpClient.Builder()
         .socketFactory(protectedSocketFactory)
-        .dns { _ -> listOf(InetAddress.getByName(bootstrapIp)) }
+        .dns(object : Dns {
+            override fun lookup(hostname: String): List<InetAddress> {
+                return listOf(InetAddress.getByName(bootstrapIp))
+            }
+        })
         .connectTimeout(4, TimeUnit.SECONDS)
         .readTimeout(4, TimeUnit.SECONDS)
         .build()
