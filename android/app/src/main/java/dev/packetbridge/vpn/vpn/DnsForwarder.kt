@@ -42,7 +42,7 @@ class DnsForwarder(
 
     private val httpClient: OkHttpClient = OkHttpClient.Builder()
         .socketFactory(protectedSocketFactory)
-        .dns { listOf(InetAddress.getByName(bootstrapIp)) }
+        .dns { _ -> listOf(InetAddress.getByName(bootstrapIp)) }
         .connectTimeout(4, TimeUnit.SECONDS)
         .readTimeout(4, TimeUnit.SECONDS)
         .build()
